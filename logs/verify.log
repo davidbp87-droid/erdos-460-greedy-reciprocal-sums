@@ -1,0 +1,8 @@
+literal pairwise-gcd definition, exact Fractions, n<=300 both conventions: OK
+total = proper + rough for all 49999 rows: OK
+argmin recomputation n=43891 total_A=2.593750456895: OK
+argmin recomputation n=43890 total_B=2.111411433207: OK
+argmin recomputation n=38640 rough=1.825899811780: OK
+last-dyadic argminima from CSV match run log: OK
+negative control (mutated proper sum): detected OK
+ALL CHECKS PASSED
